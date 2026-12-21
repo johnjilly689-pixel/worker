@@ -1,0 +1,246 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Itanagar Home & Labour Services</title>
+  <style>
+    :root {
+      --primary: #ea580c;
+      --primary-dark: #c2410c;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #cbd5e1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      background: var(--card);
+      max-width: 520px;
+      width: 100%;
+      padding: 32px;
+      border-radius: 16px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+      border: 1px solid #e2e8f0;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #ffedd5;
+      color: var(--primary-dark);
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    h1 {
+      font-size: 25px;
+      font-weight: 800;
+      margin-bottom: 8px;
+      color: #0f172a;
+    }
+
+    p.subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-bottom: 20px;
+    }
+
+    .services-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .tag {
+      background: #f1f5f9;
+      color: #334155;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 6px;
+      border: 1px solid #e2e8f0;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: #334155;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 14px;
+      color: var(--text);
+      background-color: #ffffff;
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--primary);
+      box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.15);
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    button {
+      width: 100%;
+      background: var(--primary);
+      color: #ffffff;
+      border: none;
+      padding: 14px;
+      font-size: 16px;
+      font-weight: 700;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 8px;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: var(--primary-dark);
+    }
+
+    .success-box {
+      display: none;
+      text-align: center;
+      padding: 32px 16px;
+    }
+
+    .success-icon {
+      font-size: 46px;
+      margin-bottom: 12px;
+    }
+
+    .success-box h2 {
+      font-size: 24px;
+      color: #0f172a;
+      margin-bottom: 8px;
+    }
+
+    .success-box p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    @media (max-width: 500px) {
+      .container {
+        padding: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Booking Form Section -->
+    <div id="form-section">
+      <span class="badge">Itanagar Local Services</span>
+      <h1>Trusted Multi-Service Providers in Itanagar</h1>
+      <p class="subtitle">Need quick, reliable help at home or on-site? Book verified local workers across Itanagar & Naharlagun.</p>
+
+      <div class="services-tags">
+        <span class="tag">⚡ Electrician</span>
+        <span class="tag">🔧 Plumber</span>
+        <span class="tag">🧱 Labour Work</span>
+        <span class="tag">🪚 Carpenter</span>
+        <span class="tag">🎨 Painter</span>
+        <span class="tag">🛠️ General Repair</span>
+      </div>
+
+      <form id="service-form" action="https://formsubmit.co/dekajilly@zoho.com" method="POST">
+        <input type="hidden" name="_subject" value="New Service Request - Itanagar!" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" id="next-url" value="" />
+
+        <div class="form-group">
+          <label for="service">Service Needed *</label>
+          <select id="service" name="Service_Required" required>
+            <option value="" disabled selected>Select a service...</option>
+            <option value="Electrician">Electrician</option>
+            <option value="Plumber">Plumber</option>
+            <option value="Labour Work (Loading, Shifting, Construction)">Labour Work (Loading, Shifting, Construction)</option>
+            <option value="Carpenter / Painter">Carpenter / Painter</option>
+            <option value="Other / Multiple Services">Other / Multiple Services</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="name">Full Name *</label>
+          <input type="text" id="name" name="Name" placeholder="Enter your name" required />
+        </div>
+
+        <div class="form-group">
+          <label for="whatsapp">WhatsApp Number *</label>
+          <input type="tel" id="whatsapp" name="WhatsApp_Number" placeholder="+91 98765 43210" required />
+        </div>
+
+        <div class="form-group">
+          <label for="address">Full Address in Itanagar *</label>
+          <textarea id="address" name="Address" placeholder="Sector / Colony, Landmark, House No. (e.g., Ganga, Chimpu, Bank Tinali, Naharlagun...)" required></textarea>
+        </div>
+
+        <button type="submit" id="submit-btn">Book Service Now</button>
+      </form>
+    </div>
+
+    <!-- Confirmation Section -->
+    <div class="success-box" id="success-section">
+      <div class="success-icon">✅</div>
+      <h2>We will contact you soon</h2>
+      <p>Thank you! Your request has been received. Our team in Itanagar will message or call you on WhatsApp shortly.</p>
+    </div>
+  </div>
+
+  <script>
+    // Automatically redirect back to this exact page with ?submitted=true
+    const currentUrl = window.location.href.split("?")[0];
+    document.getElementById("next-url").value = currentUrl + "?submitted=true";
+
+    // Show confirmation message when redirected back
+    if (window.location.search.includes("submitted=true")) {
+      document.getElementById("form-section").style.display = "none";
+      document.getElementById("success-section").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
+
